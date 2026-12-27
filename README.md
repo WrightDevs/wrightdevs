@@ -1,8 +1,8 @@
 # Hi, I'm Ndubuisi Righteous 👋
 
-**Frontend Developer** · Owerri, Nigeria · 🌐 [iamwright.cv](https://www.iamwright.cv)
+**Full-Stack Developer & Cybersecurity Student** · Owerri, Nigeria · 🌐 [iamwright.cv](https://www.iamwright.cv)
 
-I craft beautiful, responsive web experiences with modern technologies — passionate about clean code, user experience, and bringing ideas to life. Not just HTML/CSS/JS: I build full product experiences with React, TypeScript, AI, payments, and bots.
+I build full-stack web and mobile products end to end — interfaces, APIs, databases, payments and bots — with React, Node.js, TypeScript, Python and Supabase. B.Tech Cybersecurity student at FUTO (Federal University of Technology Owerri). Founder of WaveX. Creator of CRT Spotter.
 
 ## 🛠 What I work with
 
@@ -19,6 +19,7 @@ I craft beautiful, responsive web experiences with modern technologies — passi
 ## 🚀 Selected work
 
 - **[Sabi](https://sabi-livid.vercel.app)** — AI-powered, voice-first bookkeeping for Nigerian traders and small businesses. Speak a sale, watch it become a ledger entry.
+- **[CRT Spotter](https://www.crtspotter.cv)** — Telegram bot that spots Weekly and Daily Candle Range Theory setups across forex pairs and metals, sending plain-English alerts with chart images. Detection and alerts only — I do all analysis and entries myself.
 - **[SwiftSend AI](https://swiftsend-ai-pitch.vercel.app)** — Solana remittance agent (Hack4FUTO): natural language → on-chain transfers via Jupiter swaps.
 - **[Kingdom Steward](https://kistew.vercel.app)** — giving & pledge-tracking PWA with role hierarchy, Paystack subaccounts, Supabase RLS, NDPA-aligned privacy.
 - **[BLAC](https://blacagency.org)** — streetwear store & models agency: Supabase catalog, Flutterwave checkout, Resend emails, admin CMS.
